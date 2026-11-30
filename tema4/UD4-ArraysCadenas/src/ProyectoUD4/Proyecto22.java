@@ -1,9 +1,5 @@
 package ProyectoUD4;
 
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 /**
  *
  * @author Maitane Navarro y Miguel Ángel
@@ -15,6 +11,7 @@ public class Proyecto22 {
     public static void mostrarAlumnos(String[] nombres, double[] notas) {
         System.out.println("===== LISTA DE ALUMNOS =====");
 
+        // recorrido para mostrar alumnos y sus notas
         for (int i = 0; i < nombres.length; i++) {
             System.out.println((i + 1) + ". " + nombres[i] + " - " + notas[i]);
         }
@@ -58,7 +55,6 @@ public class Proyecto22 {
         return minima;
     }
 
-
     // contar los aprobados
     public static int contarAprobados(double[] notas) {
         int aprobados = 0;
@@ -72,7 +68,6 @@ public class Proyecto22 {
 
         return aprobados;
     }
-
 
     // contar los suspensos
     public static int contarSuspensos(double[] notas) {
@@ -135,10 +130,8 @@ public class Proyecto22 {
             // contar las letras de un nombre
             char letra = texto.charAt(i);
 
-            if (letra == 'a' || letra == 'e'
-                    || letra == 'i' || letra == 'o'
-                    || letra == 'u' || letra == 'á'
-                    || letra == 'é' || letra == 'í'
+            if (letra == 'a' || letra == 'e' || letra == 'i' || letra == 'o'
+                    || letra == 'u' || letra == 'á' || letra == 'é' || letra == 'í'
                     || letra == 'ó' || letra == 'ú') {
 
                 vocales++;
