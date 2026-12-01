@@ -6,19 +6,22 @@ package Ejercicio7;
 
 /**
  *
- * @author 06_1DAW
+ * @author Maitane Navarro
  */
 
 
 public class Temperatura {
 
-    // Guardan las características de la temperatura.
+    
+    // Atributos
+    // Guardan las caracteristicas de la temperatura
 
-    double celsius;     // Temperatura en grados Celsius.
-    String unidad;      // Unidad de medida (por ejemplo, Celsius).
+    double celsius;     // Temperatura en grados Celsius
+    String unidad;      // Unidad de medida (por ejemplo, Celsius)
 
-
-    // Muestra por pantalla la temperatura y su unidad.
+    
+    // Metodos
+    // Muestra por pantalla la temperatura y su unidad
 
     void mostrarTemperatura() {
         System.out.println(celsius + " " + unidad);
@@ -26,8 +29,8 @@ public class Temperatura {
 
 
     /*
-        Comprueba si la temperatura es inferior a cero.
-        Devuelve true si es negativa y false si no lo es.
+        Comprueba si la temperatura es inferior a cero
+        Devuelve true si es negativa y false si no lo es
     */
 
     boolean esTemperaturaNegativa() {
@@ -36,8 +39,8 @@ public class Temperatura {
 
 
     /* 
-        Convierte los grados Celsius a Fahrenheit.
-        Fórmula: Fahrenheit = (Celsius * 9 / 5) + 32.
+        Convierte los grados Celsius a Fahrenheit
+        Fomula: Fahrenheit = (Celsius * 9 / 5) + 32
     */
 
     double convertirAFahrenheit() {

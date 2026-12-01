@@ -6,26 +6,26 @@ package Ejercicio9;
 
 /**
  *
- * @author 06_1DAW
+ * @author Maitane Navarro
  */
 
 public class CuentaBancaria {
 
     // Guardan los datos de la cuenta bancaria.
 
-    String titular;          // Nombre del titular de la cuenta.
-    String numeroCuenta;     // Número identificador de la cuenta.
-    double saldo;             // Dinero disponible en la cuenta.
+    String titular;          // Nombre del titular de la cuenta
+    String numeroCuenta;     // Numero identificador de la cuenta
+    double saldo;             // Dinero disponible en la cuenta
 
 
-    // Muestra por pantalla el saldo actual de la cuenta.
+    // Muestra por pantalla el saldo actual de la cuenta
 
     void mostrarSaldo() {
         System.out.println("Saldo actual: " + saldo + " euros");
     }
 
 
-    // Recibe una cantidad de dinero y la suma al saldo.
+    // Recibe una cantidad de dinero y la suma al saldo
 
     void ingresar(double cantidad) {
         saldo = saldo + cantidad;
@@ -33,9 +33,9 @@ public class CuentaBancaria {
 
 
     /* 
-        Comprueba si hay dinero suficiente.
-        Si hay saldo suficiente, resta la cantidad.
-        Si no hay dinero suficiente, no realiza la operación.
+        Comprueba si hay dinero suficiente
+        Si hay saldo suficiente, resta la cantidad
+        Si no hay dinero suficiente, no realiza la operacion
     */
     
     void retirar(double cantidad) {
@@ -48,10 +48,9 @@ public class CuentaBancaria {
 
 
     /*    
-        Comprueba si existe dinero suficiente para realizar
-        una operación.
-        Devuelve true si hay saldo suficiente.
-        Devuelve false si no hay saldo suficiente.
+        Comprueba si existe dinero suficiente para realizar una operacion
+        Devuelve true si hay saldo suficiente
+        Devuelve false si no hay saldo suficiente
     */
 
     boolean tieneSaldo(double cantidad) {
