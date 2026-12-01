@@ -9,20 +9,20 @@ package Ejercicio5;
  * @author mai_n
  */
 
-public class Ejercicio5 {
+public class PropiaClase {
 
     // ATRIBUTOS
-    String titulo;
-    String plataforma;
-    int añoLanzamiento;
-    double precio;
-    boolean disponible;
+    String titulo;       // Nombre del videojuego.
+    String plataforma;   // Consola o plataforma donde se juega.
+    int anoLanzamiento;            // Año en el que se lanzó.
+    double precio;       // Precio del videojuego.
+    boolean disponible; // Indica si está disponible (true o false).
 
     // METODO 1
     void mostrarInformacion() {
         System.out.println("Titulo: " + titulo);
         System.out.println("Plataforma: " + plataforma);
-        System.out.println("Año de lanzamiento: " + añoLanzamiento);
+        System.out.println("Año de lanzamiento: " + anoLanzamiento);
         System.out.println("Precio: " + precio + " euros");
         System.out.println("Disponible: " + disponible);
     }
@@ -42,3 +42,4 @@ public class Ejercicio5 {
         disponible = false;
     }
 }
+
