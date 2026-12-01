@@ -28,5 +28,12 @@ package Ejercicio1;
  * @author 06_1DAW
  */
 public class EjercicioAula {
-    
-}
+            int numero;
+            int capacidad;
+            int planta;
+            boolean ocupada;
+
+            void abrirAula() {}
+            void cerrarAula() {}
+            void reservarAula() {}
+        }
