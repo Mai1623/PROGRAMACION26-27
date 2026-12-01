@@ -38,8 +38,11 @@ public class Persona {
     
     // metodos
     void saludar() {
-        System.out.println("Hola, soy " + nombre + " tengo " + edad + " años.");
+        System.out.println("Hola, soy " + nombre);
     }
    
+    void saludar1() {
+        System.out.println("Tengo " + edad + " años.");
+    }
 
 }

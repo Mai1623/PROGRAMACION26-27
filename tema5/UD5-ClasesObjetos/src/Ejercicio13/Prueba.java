@@ -16,6 +16,7 @@ public class Prueba {
         
         
         persona1.saludar();
+        persona1.saludar1();
                 
         
     }
