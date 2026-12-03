@@ -8,7 +8,7 @@ package Ejercicio6;
  *
  * @author 06_1DAW
  */
-public class EjercicioHabitacion {
+public class Habitacion {
 
     // Guardan las características de la habitacion.
 

@@ -8,13 +8,13 @@ package Ejercicio6;
  *
  * @author 06_1DAW
  */
-public class EjercicioReserva {
+public class Reserva {
 
     // Guardan los datos de la reserva.
 
     int numeroReserva;       // Identificador de la reserva.
     int dias;                // Numero de noches reservadas.
-    EjercicioHabitacion habitacion;   // Habitacion asociada a la reserva.
+    Habitacion habitacion;   // Habitacion asociada a la reserva.
 
 
     // Utiliza el metodo calcularPrecio de Habitacion para conocer el coste total de la estancia.
