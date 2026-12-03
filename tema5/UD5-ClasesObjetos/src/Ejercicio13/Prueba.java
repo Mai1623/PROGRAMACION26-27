@@ -10,7 +10,11 @@ package Ejercicio13;
  */
 public class Prueba {
     public static void main(String[] args) {
+       
+        // Crear una persona
         Persona persona1 = new Persona();
+       
+        // Mostrar los datos
         persona1.nombre = "Laura";
         persona1.edad = 22;
         

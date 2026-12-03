@@ -19,6 +19,11 @@ public class Prueba {
         Producto p2 = new Producto("Ratón", 20, 15);
         Producto p3 = new Producto("Teclado", 30, 8);
 
+        // Para imprimir nombre
+        System.out.println(p1.nombre);
+        
+        // Para imprimir referencia
+        
         // Mostrar los datos
         p1.mostrarDatos();
         p2.mostrarDatos();

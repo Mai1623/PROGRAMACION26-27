@@ -16,6 +16,7 @@ public class Prueba {
 
     public static void main(String[] args) {
 
+        // Constructor
         ReservaHotel reserva1 = new ReservaHotel("Ana", 10, 50);
 
         reserva1.mostrarFactura();
