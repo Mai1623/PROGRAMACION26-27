@@ -7,14 +7,25 @@ Guía paso a paso:
     Recorre con un for los números del 1 al 30.
     Comprueba con if (i % 3 == 0) si el número es múltiplo de 3; si lo es, súmalo a la variable suma.
 
-
 */
-package tema2;
+package Tema2;
 
 /**
  *
- * @author Maitane Navarro
+ * @author mai_n
  */
+
 public class Ejercicio7 {
+    public static void main(String[] args) {
+        int suma = 0;
+        
+        for (int i = 1; i <= 30; i++){
+            if (i % 3 == 0){
+                suma = suma +i;
+                System.out.println("los multiplos son: " + i);
+            }
+       }
+            System.out.println("La suma total es: " + suma);
+    }
     
 }

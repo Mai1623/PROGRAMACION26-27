@@ -9,28 +9,32 @@ Guía paso a paso:
 
 
 */
-package tema2;
+package Tema2;
 
 /**
  *
- * @author Maitane Navarro
+ * @author mai_n
  */
 
 import java.util.Scanner;
+
 public class Ejercicio5 {
     public static void main(String[] args) {
-        Scanner teclado = new Scanner(System.in);
+        Scanner teclado = new Scanner(System.in);    
+        
+        //iniciamos numero 
         int numero = 0;
         
-        while (numero >= 0){
-        System.out.println("Introduce un numero: ");
-        numero = teclado.nextInt();
-        
-        if (numero >= 0){
-            System.out.println("Numero introducido: " + numero);
-       }else{
-            System.out.println("Numero negativo");
+        while (numero >=0){
+            System.out.println("Mete un numero.");
+            numero = teclado.nextInt();
+             if (numero >=0){
+                System.out.println("Numero correcto.");
+            } else {
+                System.out.println("Numero incorrecto.");
+            }
         }
+        
     }
-    }
+    
 }

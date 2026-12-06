@@ -7,20 +7,21 @@ Guía paso a paso:
     Dentro del bucle, evalúa si i es par mediante la condición if (i % 2 == 0).
     Imprime únicamente el valor si la condición del if se cumple.
 
-
 */
-
-package tema2;
+package Tema2;
 
 /**
  *
- * @author Maitane Navarro
+ * @author mai_n
  */
+
+
 public class Ejercicio4 {
     public static void main(String[] args) {
-        for (int i = 1; i <=10 ; i++){
+        
+        for (int i = 1; i <= 10; i++){
             if (i % 2 == 0){
-                System.out.println("Los numeros pares son: " + i);
+                System.out.println("El numero " + i + " es par");
             }
         }
     }

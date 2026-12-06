@@ -1,4 +1,4 @@
-package ProyectoUD4;
+package proyectos;
 
 /**
  *
