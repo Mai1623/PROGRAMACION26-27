@@ -33,8 +33,47 @@ public class Producto {
     // constructor con datos productos
     public Producto(String nombre, double precio, int stock) {
         this.nombre = nombre;
-        this.precio = 0;
-        this.stock = 0;
+        this.precio = precio;
+        this.stock = stock;
+    }
+    // Getter para tener nombre
+    public String getNombre(){
+        return nombre;
+    }
+    // Getter para tener precio 
+    public double getPrecio(){
+        return precio;
+    }
+    // Getter para tener stock
+    public int getStock(){
+        return stock;
+    }
     
-    // setter 
+    // Setter para modificar nombre
+    public void setNombre(String nombre) {
+    this.nombre = nombre;
+}
+    // Setter para modificar precio mayor que cero
+    public void setPrecio(double precio) {
+        if (precio >= 0) {
+            this.precio = precio;
+        } else {
+            System.out.println("Error: el precio no puede ser negativo.");
+        }
+    }
+
+    // Setter para modificar stock mayor que cero
+    public void setStock(int stock) {
+        if (stock >= 0) {
+            this.stock = stock;
+        } else {
+            System.out.println("Error: el stock no puede ser negativo.");
+        }
+    }
+    
+    // calcular valor economico 
+    public double calcularValorStock() {
+        return precio * stock;
+    }
+    
 }

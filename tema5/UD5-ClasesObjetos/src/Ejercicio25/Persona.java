@@ -8,6 +8,7 @@ package Ejercicio25;
  *
  * @author 06_1DAW
  */
+
 public class Persona {
     // Atributos
     private String nombre;
@@ -34,15 +35,18 @@ public class Persona {
     }
     
     public int setEdad(int edad){
-       this.edad = edad;
-        return edad;
+        if (edad <=0){
+            this.edad=edad;
+            } else {
+            System.out.println("Edad no puede ser negativa");
+        }
+        return 0;
     }
 
     // 4. El setter de edad debe impedir que se asignen valores negativos
 
     // 5. Un metodo  mostrarInformacion().
     public void mostrarInformacion() {
-
         System.out.println("Nombre: " + nombre);
         System.out.println("Edad: " + edad);
     }    
