@@ -22,6 +22,32 @@ package Ejercicio22;
  *
  * @author 06_1DAW
  */
+
+
 public class Coche {
+    // atributos
+    String marca;
+    String modelo;
+    int velocidad;
     
+    // constructor sin parametros
+    public Coche (){
+        this.marca = "Desconocida";
+        this.modelo = "Sin modelo";
+        this.velocidad = 0;
+     }
+     
+    // constructor con parametros
+    public Coche(String marca, String modelo) {
+        this.marca = marca;
+        this.modelo = modelo;
+        this.velocidad = 0;
+        
+    // mostrar informacion
+    public void mostrarInformacion() {
+        System.out.println("Marca: " + marca);
+        System.out.println("Modelo: " + modelo);
+        System.out.println("Velocidad: " + velocidad + " km/h");
+
+    }
 }
