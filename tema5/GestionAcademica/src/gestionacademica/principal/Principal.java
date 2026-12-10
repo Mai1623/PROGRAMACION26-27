@@ -4,6 +4,8 @@
  */
 package gestionacademica.principal;
 
+import gestionacademica.modelo.Alumno;
+
 /**
  *
  * @author 06_1DAW
