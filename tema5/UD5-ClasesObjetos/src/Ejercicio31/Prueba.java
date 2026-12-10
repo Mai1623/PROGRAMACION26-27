@@ -21,15 +21,30 @@ package Ejercicio31;
  * @author Maitane Navarro
  */
 
+
+
 import java.util.Scanner;
 
 public class Prueba {
+
     public static void main(String[] args) {
-        Scanner teclado =  new Scanner(System.in);
-        
-        // pedir temperatura usuario
-        System.out.println("Introduce una temperatura: ");
+
+        Scanner teclado = new Scanner(System.in);
+
+        // aqui pido al usuario una temperatura en celsius
+        System.out.print("introduce una temperatura en celsius: ");
         double celsius = teclado.nextDouble();
-              
+
+        // aqui realizo las conversiones utilizando los metodos estaticos
+        double fahrenheit = ConversorTemperaturas.celsiusAFahrenheit(celsius);
+
+        double kelvin = ConversorTemperaturas.celsiusAKelvin(celsius);
+
+        // aqui muestro los resultados
+        System.out.println("grados fahrenheit: " + fahrenheit);
+
+        System.out.println("grados kelvin: " + kelvin);
+
+        teclado.close();
     }
 }

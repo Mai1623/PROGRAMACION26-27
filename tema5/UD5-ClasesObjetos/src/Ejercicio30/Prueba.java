@@ -25,6 +25,9 @@ public class Prueba {
         int resultadoMultiplicacion = Calculadora.multiplicar (10, 5);
         double resultadoDivision = Calculadora.dividir (10, 5);
         
+        // aqui compruebo que pasa cuando intento dividir entre cero
+        System.out.println("division entre cero: " + Calculadora.dividir(10, 0));
+        
         System.out.println("suma: " + resultadoSuma);
         System.out.println("resta: " + resultadoResta);
         System.out.println("multiplicacion: " + resultadoMultiplicacion);

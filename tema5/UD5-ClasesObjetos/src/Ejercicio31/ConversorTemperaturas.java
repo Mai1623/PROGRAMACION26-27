@@ -22,19 +22,22 @@ package Ejercicio31;
  * @author Maitane Navarro
  */
 
+
 public class ConversorTemperaturas {
-    // celsiusAFahrenheit
-    public static double celsiusAFahrenheit(double celsius){
-        return (celsius  * 9 / 5 ) + 32;
+
+    // este metodo convierte grados celsius a fahrenheit
+    public static double celsiusAFahrenheit(double celsius) {
+        return (celsius * 9 / 5) + 32;
     }
-    
-    // fahrenheitACelsius
-    public static double fahrenheitACelsius(double fahrenheit){
-        return (fahrenheit - 32) * 5 /9 ;
+
+    // este metodo convierte grados fahrenheit a celsius
+    public static double fahrenheitACelsius(double fahrenheit) {
+        return (fahrenheit - 32) * 5 / 9;
     }
-    
-    // celsiusAKelvin
-    public static double celsiusAKelvin(double celsius){
+
+    // este metodo convierte grados celsius a kelvin
+    public static double celsiusAKelvin(double celsius) {
         return celsius + 273.15;
     }
 }
+
