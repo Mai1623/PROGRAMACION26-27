@@ -12,7 +12,6 @@ En el método main:
     controlar esta situación.
 Objetivo: declarar e invocar métodos estáticos desde otra clase.
 
-
 */
 package Ejercicio30;
 

@@ -1,14 +1,14 @@
 /*
 Utilidades matemáticas
-Crea una clase UtilidadesMatematicas con los siguientes métodos estáticos:
-esPar(int numero): devuelve true si es par.
-esPositivo(int numero): devuelve true si es positivo.
-esMultiplo(int numero, int divisor): devuelve true si el primer número es múltiplo del segundo. Controla el caso de divisor cero.
-mayor(int a, int b): devuelve el mayor de los dos números.
+    Crea una clase UtilidadesMatematicas con los siguientes métodos estáticos:
+    esPar(int numero): devuelve true si es par.
+    esPositivo(int numero): devuelve true si es positivo.
+    esMultiplo(int numero, int divisor): devuelve true si el primer número es múltiplo del segundo. Controla el caso de divisor cero.
+    mayor(int a, int b): devuelve el mayor de los dos números.
 En el método main:
-Solicita dos números.
-Utiliza todos los métodos.
-Muestra los resultados.
+    Solicita dos números.
+    Utiliza todos los métodos.
+    Muestra los resultados.
 Objetivo: crear una pequeña biblioteca de métodos estáticos reutilizables.
 */
 package Ejercicio32;

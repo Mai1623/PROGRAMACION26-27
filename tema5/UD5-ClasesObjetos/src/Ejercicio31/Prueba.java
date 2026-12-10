@@ -4,9 +4,9 @@ Crea una clase ConversorTemperaturas que incluya los siguientes métodos estáti
     fahrenheitACelsius(double fahrenheit): convierte grados Fahrenheit a Celsius.
     celsiusAKelvin(double celsius): convierte grados Celsius a Kelvin.
 Fórmulas:
-F=C95+32
-C=(F-32)59
-K=C+273.15
+    F=C95+32
+    C=(F-32)59
+    K=C+273.15
 En el método main:
     Solicita una temperatura al usuario.
     Muestra su equivalencia en las otras dos unidades.
