@@ -10,5 +10,13 @@ package gestionacademica.utilidades;
  */
 
 public class CalculadoraNotas {
+    // recibe la nota y comprueba si es mayor o igul a 5
+    public static boolean esAprobado(double nota){
+        return nota >=5;
+    }
     
+    // recibe dos notas, las suma y hace la media y la devuelve
+    public static double calcularMedia(double nota1, double nota2) {
+        return (nota1 + nota2) /2;
+    }
 }
