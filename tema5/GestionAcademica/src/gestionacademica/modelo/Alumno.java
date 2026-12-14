@@ -1,7 +1,35 @@
 /*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
+Crea un proyecto Java llamado GestionAcademica.
+Organiza las clases en los siguientes paquetes:
+gestionacademica
+│
+├── modelo
+│   └── Alumno.java
+│
+├── utilidades
+│   └── CalculadoraNotas.java
+│
+└── principal
+    └── Principal.java
+Clase Alumno:
+Atributos:
+    nombre (String).
+    nota (double).
+Constructor y métodos:
+    Constructor para inicializar los atributos.
+    Getters.
+    mostrarInformacion().
+Clase CalculadoraNotas:
+Métodos estáticos:
+    esAprobado(double nota): devuelve si una nota es igual o superior a 5.
+    calcularMedia(double nota1, double nota2): devuelve la media de dos notas.
+Clase Principal:
+Crea tres alumnos.
+Utiliza los métodos de CalculadoraNotas.
+Muestra los datos y si cada alumno ha aprobado.
+Objetivo: organizar clases mediante paquetes e importaciones.
+
+*/
 package gestionacademica.modelo;
 
 /**
@@ -20,7 +48,7 @@ public class Alumno {
         this.nota = nota;
     }
     
-    //getter
+    // getter
     public String getNombre() {
         return nombre;
     }
@@ -29,7 +57,7 @@ public class Alumno {
         return nota;
     }
     
-    //mostrar informacion
+    // mostrar informacion
     public void mostrarInformacion() {
         System.out.println("Nombre: " + nombre);
         System.out.println("Nota: " + nota);

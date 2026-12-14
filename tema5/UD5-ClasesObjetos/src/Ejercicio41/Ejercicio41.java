@@ -1,6 +1,19 @@
 /*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+Crea un programa que utilice las siguientes clases:
+    Scanner.
+    Random.
+    ArrayList.
+El programa debe:
+    Solicitar al usuario cinco números enteros.
+    Almacenarlos en un ArrayList<Integer>.
+    Mostrar los números introducidos.
+    Generar un número aleatorio entre 1 y 10.
+    Comprobar si ese número aparece en la lista.
+Organiza las importaciones correctamente:
+    import java.util.Scanner;
+    import java.util.Random;
+    import java.util.ArrayList;
+Objetivo: utilizar clases de la biblioteca estándar de Java.
  */
 package Ejercicio41;
 
